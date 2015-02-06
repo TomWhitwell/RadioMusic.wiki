@@ -61,4 +61,9 @@ But I don't think I'd want to sacrifice reset in for EOF out.
 Paul Stoffregen: Just wanted to let you know Frank B is working on porting the Real Netwoks Helix MP3 code. Already a couple people have managed to get their Teensy to play MP3 files. The code is still pretty rough, but at least it is possible.   
 However, seeking in MP3 is tricky. The data is stored in 26 millisecond overlapping blocks, which isn't nearly as nice to work with as uncompressed audio. It also tends to eat up chunks of CPU time every 26 ms, which might add some noticeable latency.
 
+##A Mac has put a load of weird files on the SD Card  
+Jonachi wrote: "I downloaded the Empty SD Card File Format file and opened it up on my PC. When opened it creates a lot of extra folders since it seems to have been created on a mac."  
+The module ignores all that Mac-created cruft, but I don't know if opening it on a PC changes the nature of those files in any way.  
+You're safe to delete them all that guff on the PC, leaving the SD card showing only the folders described.  
+At the moment, the module ignores any folders starting SPOTL or TRASH and any files starting "_" or not ending ".raw". If that set of rules needs to be expanded, it's relatively simple.  
 
