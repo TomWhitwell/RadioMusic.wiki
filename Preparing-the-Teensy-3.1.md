@@ -12,7 +12,7 @@
 1. Test that Loader system is working by installing the fast and slow Blink demo files on your Teensy and seeing the LED flashing
 1. If you have any trouble, check the [Teensy Troubleshooting](https://www.pjrc.com/teensy/troubleshoot.html) page. Make sure you have a proper USB cable, not a cheapo charging-only cable. Kindle cables work well! 
 1. If all is well, download and install [Latest Radio Music Firmware Hex File](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/hex%20files/Latest/). 
-Temporary link to [zipped version of the Hex file here] (https://dl.dropboxusercontent.com/u/4111086/RadioMusic1_1.cpp.hex.zip)
+Temporary link to [zipped version of the Hex file here] (https://dl.dropboxusercontent.com/u/4111086/RadioMusic1_1.cpp.hex.zip) <- Zip is friendlier if you're not a Github ninja.
 1. Having trouble? Check the [troubleshooting page](https://github.com/TomWhitwell/RadioMusic/wiki/Troubleshooting-the-Radio-Music-module). 
 
 
