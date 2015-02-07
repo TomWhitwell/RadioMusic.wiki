@@ -32,7 +32,7 @@ If Module Test is OK, but the module still doesn't work when you put RadioMusic1
 ![](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/BuildImages/rawbutton.png) 
 - The file will either open in the browser or download  
 - You can 'right click' on the Raw button to choose 'download as' and grab the raw file 
-
+- Having trouble? Open the .hex file in a text editor. You should see a string of hex code: 10 E6 78 A5 etc. If it looks like HTML web source code, you've made a mistake.  
 
 #Module FAQ
 
