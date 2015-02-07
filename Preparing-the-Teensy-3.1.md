@@ -11,7 +11,8 @@
 1. Install and follow the instructions for your version 
 1. Test that Loader system is working by installing the fast and slow Blink demo files on your Teensy and seeing the LED flashing
 1. If you have any trouble, check the [Teensy Troubleshooting](https://www.pjrc.com/teensy/troubleshoot.html) page. Make sure you have a proper USB cable, not a cheapo charging-only cable. Kindle cables work well! 
-1. If all is well, download and install [Latest Radio Music Firmware Hex File](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/hex%20files/Latest/)
+1. If all is well, download and install [Latest Radio Music Firmware Hex File](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/hex%20files/Latest/). 
+1. Having trouble? Check the [troubleshooting page](https://github.com/TomWhitwell/RadioMusic/wiki/Troubleshooting-the-Radio-Music-module). 
 
 
 ##Hardware  
@@ -37,5 +38,4 @@
 - If you have a spare breadboard, you can use it to hold the pins and the Teensy while soldering 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/26.jpg)  
 - You can also use [stackable headers](https://www.sparkfun.com/products/10007) in these pins. This would make it possible to use the headers as an expansion port for the module, but makes the overall module a little deeper. 
-
 
