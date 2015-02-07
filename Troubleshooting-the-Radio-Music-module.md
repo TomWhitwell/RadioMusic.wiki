@@ -25,7 +25,8 @@ If Module Test is OK, but the module still doesn't work when you put RadioMusic1
 - If the module is OK and the firmware is in, and it still doesn't work, there is something wrong with the SD card contents. [Details](https://github.com/TomWhitwell/RadioMusic/wiki/SD-Card%3A-Format-%26-File-Structure)  
 
 ##How do I download .hex files from Github?   
-- Github can be slightly counterintuitive  
+- Please read this section carefully. Quite a few people have had trouble with this stage. If you get errors while installing the firmware, this is probably what's gone wrong.  
+- Github can be slightly counterintuitive for new users.  
 - The easiest way to start is to navigate to the [Radio Music homepage](https://github.com/TomWhitwell/RadioMusic), and use the 'Download .zip' button on the right hand side about half way down. That gives you a bundle of the entire repository.  
 - If you need to download a specific file, navigate to the file, then click the 'Raw' button  
 ![](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/BuildImages/rawbutton.png) 
