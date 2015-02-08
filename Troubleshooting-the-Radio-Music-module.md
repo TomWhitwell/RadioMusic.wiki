@@ -6,7 +6,8 @@
 - If you can face it, check every resistor value  
 - Check the orientation of every diode, transistor, LED and IC  
 - Have you installed the ICs?  
-- Are you using inputs as outputs, or vice-versa? (This is a classic guitar pedal building mistake)  
+- Are you using inputs as outputs, or vice-versa? (This is a classic guitar pedal building mistake)
+- ![](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/BuildImages/pitchshift.png)    
 
 ##Test Sketches 
 - BLINK: When installing [Teensy Loader](http://www.pjrc.com/teensy/loader.html), you used two blink sketch .hex files to check the upload process was working. Reinstall these on the finished module. If you cut the power trace, you'll need both +/-12v ribbon cable power and USB power to make it work.  If these sketches work, you know the Teensy is happy, and USB connection is healthy.  
