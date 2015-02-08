@@ -3,7 +3,7 @@
 - To compile it, you will need modified versions of 
     - SD.cpp (found in the main Arduino package)  
     - play_sd_raw.cpp  - In Teensy Audio Library  
-    - play_sc_raw.h    - In Teensy Audio Library  
+    - play_sd_raw.h    - In Teensy Audio Library  
 - The modified versions are [here]( https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/Edited%20teensy%20files)  
  
 
