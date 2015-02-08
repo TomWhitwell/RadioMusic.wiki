@@ -10,7 +10,9 @@ The following files take up just over 8gb on a SD Card.
 - [Mirror 1 (Google Docs, no Password)](https://drive.google.com/file/d/0B1xKijOXeIWqWFVYQzZpUzRZRFk/view)  
 - [Mirror 2 (California, HTTP, Dreamhost, .rar compressed to 4.9gb)](http://thonk.rakumin.org/)  
 - [Mirror 3 (Switzerland, .rar compressed to 4.9gb, direct link to file)](http://infinitesimal.eu/files/16gb%20Disk.rar)
-- [Mirror 4 (Washington DC, HTTP, 8gb .zip)](http://www.oomst.com/thonk/16gb-Disk-23-11-1.zip)  
+- [Mirror 4 (Washington DC, HTTP, 5gb .rar)](http://www.oomst.com/thonk/16gb%20Disk.rar)  
+
+Use [WinRAR](http://www.rarlab.com/download.htm) in Windows or [UnrarX](http://www.unrarx.com/) in OSX to extract RAR archives.
 
 ##0 &#9675;&#9675;&#9675;&#9675; Broadcast Radio 
 A selection of 30 minute recordings, mainly taken from Internet Radio streams, October 2014.  
