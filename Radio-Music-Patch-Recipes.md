@@ -23,3 +23,23 @@
 - Run the output through a Music Thing Spring Reverb. Patch the 2+4 output into a Maths channel, or other envelope generator. Send that envelope to the CV control input, for random, looping, tempo-synced reverb depth changes.  
 - It's even more fun with non-drum samples  
  
+## Fake Timestretch  
+
+####Ingredients  
+- Radio Music   
+- Squarewave oscillator    
+- Maths or other AD envelope    
+
+####Method 
+- Preparation
+    - Use a short sample - one of the drum loops is a good place to start. All samples are divided up into 1024 or fewer slices (start points) - on a long sample, those slices are too large for this trick. 
+    - Use the following settings in settings.txt: MUTE=0 | DECLICK=0 | ChanPotImmediate=1 | ChanCVImmediate=0 | StartPotImmediate=0 | StartCVImmediate=0 | StartCVDivider=2 | Looping=1  
+- Set the Start pot to 7 o'clock 
+- Put the squarewave oscillator into Reset so you get fast repeated hits  
+- Connect channel 1 or 4 of a Maths, main output, to Start   
+    - Tweak Rise, Fall,output scale and oscillator frequency until you get something cool. Start with output scale at 2 o'clock. Set the shape to LIN. With Rise up and Fall on zero, the file will go forwards.  The other way, it will go backwards. 
+- [DEMO VIDEO](https://www.youtube.com/watch?v=y9yhMy0LvQo)    
+
+####Extra Sauce  
+- Everything in the patch is CV controllable - direction, sample speed (oscillator frequency) etc.  
+ 
