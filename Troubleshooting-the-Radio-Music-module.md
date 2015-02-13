@@ -79,5 +79,5 @@ You're safe to delete them all that guff on the PC, leaving the SD card showing 
 At the moment, the module ignores any folders starting SPOTL or TRASH and any files starting "_" or not ending ".raw". If that set of rules needs to be expanded, it's relatively simple.  
 
 ##I converted a bunch of files to .raw, and some play at the wrong speed  
-This happens is if you converted files that were not recorded at 44.1khz, without resampling them. If you convert a 96k into a 44k .raw file without resampling, it will play at less than half speed - ie more than an octave lower. Similarly, a 22k file will sound like Mikey Mouse. The solution is to convert your files to 44.1k, at 16 bits, then convert them to .raw. Similarly, trying to play a converted 24 bit (or 8 bit) files will create strange noises.  
-
+This happens is if you convert files that were not recorded at 44.1khz. If you convert a 96k into a 44k .raw file without resampling, it will play at less than half speed - ie more than an octave lower. Similarly, a 22k file will sound like Mikey Mouse. The solution is to resample your files to 44.1k, at 16 bits, then convert them to .raw. 
+Similarly, trying to play a converted 24 bit (or 8 bit) files will create strange noises.
