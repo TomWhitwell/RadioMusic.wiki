@@ -27,8 +27,8 @@ Looping=1
 - If DECLICK is high and you repeatedly trigger changes, the audio may appear to be constantly faded out - it will never get loud enough to hear   
 
 ###ShowMeter  
-- If ShowMeter is true (0), the 4 LEDs at the top of the module act as a VU meter when audio is playing  
-- If ShowMeter is false (1), the 4 LEDs display the current bank number in binary  
+- If ShowMeter is true (1), the 4 LEDs at the top of the module act as a VU meter when audio is playing  
+- If ShowMeter is false (0), the 4 LEDs display the current bank number in binary  
 
 ###meterHIDE  
 - If ShowMeter is true, meterHIDE sets how long the number is shown after changing banks, in milliseconds  
