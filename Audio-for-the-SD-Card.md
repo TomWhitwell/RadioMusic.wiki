@@ -89,14 +89,14 @@ TREATISE.RAW | Cornelius Cardew, Treatise
 FELDMAN2.RAW | Morton Feldman: King of Denmark (performed by Max Neuhaus) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
 
 
-##6 &#9679;&#9679;&#9679;&#9675; Avant-Garde Songs and Poetry  
+##6 &#9675;&#9679;&#9679;&#9675; Avant-Garde Songs and Poetry  
 FLATUS.RAW | Italian Flatus Vocal Trio - Tabula Plena/Grosso Modo/Nana (Source: [UbuWeb](http://www.ubu.com/sound/flatus.html))  
 ABRAMO.RAW | Marina Abramoviç - Bioguarde, Ulay (Source: [UbuWeb](http://www.ubu.com/sound/flatus.html))  
 MONK.RAW | Meredith Monk, Rally (Source: [UbuWeb](http://www.ubu.com/sound/monk.html))  
 FELDMAN.RAW | Morton Feldman: Three Voices (For Joan La Barbara) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
 LABRA.RAW | Joan La Barbara: selections from 73 Poems (Source: [UbuWeb](http://www.ubu.com/sound/lab.html))  
 
-##7 &#9675;&#9675;&#9675;&#9679; Drum Loops  
+##7 &#9679;&#9679;&#9679;&#9675; Drum Loops  
 BREAK1.RAW  
 BREAK2.RAW  
 BREAK3.RAW  
@@ -116,13 +116,13 @@ PBELL.RAW |  Packard Bell Stereophonic Demonstration Record (Source: [YouTube](h
 PROJECT.RAW | Project 3 Stereo Test Record (Source: [YouTube](https://www.youtube.com/watch?v=JGJxUEBRASA))  
 STFIDEL.RAW | Stereo Fidelity Demonstrator (Source: [YouTube](https://www.youtube.com/watch?v=68nLAyzLsrQ))  
 
-##9 &#9675;&#9679;&#9675;&#9679; Music From Earth    
+##9 &#9679;&#9675;&#9675;&#9679; Music From Earth    
 This folder includes the musical recordings on the the [Voyager Golden Record](http://voyager.jpl.nasa.gov/spacecraft/goldenrec.html), the 12" gold-plated copper disks placed on board the Voyager interstellar probes launched in 1977. In 2012, the disk on board Voyager 1 left the solar system, 18bn kms from the Sun. The musical selections were made by a committee chaired by Carl Sagan, and include a court gamelan from Java, Chuck Berry, Stravinsky's 'Rite of Spring' and three pieces by Bach. [Full details](http://voyager.jpl.nasa.gov/spacecraft/music.html) [Source: Archive.org](https://archive.org/details/Voyager1)  
 
-##10 &#9679;&#9679;&#9675;&#9679; Sounds From Earth  
+##10 &#9675;&#9679;&#9675;&#9679; Sounds From Earth  
 This folder includes the speech and sound recordings on the Golden Record, including animal noises, morse code, a jet fighter taking off, greetings in 55 languages and [Laurie Spiegel's Harmonices Mundi](http://www.spin.com/articles/laurie-spiegel-harmonices-mundi-voyager-golden-record/).  [Full details and source: Nasa.gov](http://voyager.jpl.nasa.gov/spacecraft/sounds.html)   
 
-##15 &#9679;&#9675;&#9679;&#9679;Test Files  
+##15 &#9679;&#9679;&#9679;&#9679;Test Files  
 These are quite unpleasant to listen to - you might want to delete them before using the module musically. Or you might want to make more - The 'Generate' menu in Audacity can create a lot of interesting sounds, which can the be exported.      
 SILENCE2.raw  | Silence.    
 TONE1.raw     |  440hz   
