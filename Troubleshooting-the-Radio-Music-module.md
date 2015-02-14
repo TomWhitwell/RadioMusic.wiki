@@ -85,7 +85,7 @@ Similarly, trying to play a converted 24 bit (or 8 bit) files will create strang
 ##I forgot to cut the power trace on the Teensy!  
 - The build instructions [say you should cut the power trace before installing the Teensy](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy-3.1#cut-the-usb-power-trace)  
 - If you forget, the module will work fine. You can power it in the case, and you can power the teensy over USB to reprogram the chip. 
-- It will only cause a problem if you want to connect the module to power and USB *at the same time*  
+- It will only cause a problem if you want to connect the module to power and USB *at the same time*. You might want to do this for convenience if you're developing firmware, or if you need to have a serial connection to the computer while the module is running for troubleshooting or serial MIDI / OSC.   
 - I (Tom) forgot the trace myself in a couple of builds and found it's quite possible cut (scrape through) the trace after the module is mounted - use a little precision screwdriver or something and be careful but firm!  
 
  
