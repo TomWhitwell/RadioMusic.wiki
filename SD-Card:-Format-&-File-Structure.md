@@ -6,7 +6,7 @@
 - Files should be: 
     - Mono
     - 16 Bit 
-    - 44.1 hz 
+    - 44.1 kHz 
     - Headerless Wav files 
     - using the .raw suffix 
 - The module can read up to 16 folders in the top level directory of the SD card
