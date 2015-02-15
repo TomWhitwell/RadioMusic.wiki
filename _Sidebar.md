@@ -18,6 +18,7 @@
 
 ##Hacking and expanding the module 
 1. [[Reprogramming the module|Reprogramming-the-module]]  
+1. [[Alternative firmware for Radio Music|Alternative-firmware-for-Radio-Music]]  
 
 ##Background
 1. [[John Cage, Stockhausen and music from radio|Compositions-based-on-radio-broadcasts]]
