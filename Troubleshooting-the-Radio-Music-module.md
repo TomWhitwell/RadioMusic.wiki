@@ -87,5 +87,7 @@ Similarly, trying to play a converted 24 bit (or 8 bit) files will create strang
 - If you forget, the module will work fine. You can power it in the case, and you can power the teensy over USB to reprogram the chip. 
 - It will only cause a problem if you want to connect the module to power and USB *at the same time*. You might want to do this for convenience if you're developing firmware, or if you need to have a serial connection to the computer while the module is running for troubleshooting or serial MIDI / OSC.   
 - I (Tom) forgot the trace myself in a couple of builds and found it's quite possible cut (scrape through) the trace after the module is mounted - use a little precision screwdriver or something and be careful but firm!  
+- If you don't plan to develop code for the module, or troubleshoot it, then it's probably easier NOT to cut the trace. That's the easiest way to upload firmware in future.  
 
- 
+##Why does the module load files in folders in a strange random, but fixed, order?   
+- Eclectics replies: It looks like the order is just the FAT order. There are some utilities on mac and PC to physically rearrange the FAT on attached drives to sort files alphabetically. Perhaps that's the easiest solution?  
