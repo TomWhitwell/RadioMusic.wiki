@@ -21,6 +21,7 @@ Bottoms of Rev 1 boards
 - If you are using a Rev1 board, fix the grounding problem on R21 and R10 by soldering their legs to R13 at the 'super careful' end. **This is already fixed on the red PCBs from Thonk**.   
     - NB: Red boards from Thonk also say Rev1 (Sorry!).  
     - Your board is **fixed** if it has: Curved traces, R11 is 1.5k (not 1k), you can see a trace between the legs of R21, R13, R10. **Fixed** boards do not need this ground bug fix.  
+    - For more help identifying a Rev1 PCB, [go here](https://github.com/TomWhitwell/RadioMusic/issues/58#issuecomment-75209184)
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/42.jpg)  
 Fixing the ground bug on the Rev1 boards.
