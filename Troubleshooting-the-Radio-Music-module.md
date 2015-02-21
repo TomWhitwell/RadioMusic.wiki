@@ -6,6 +6,7 @@
 - If you can face it, check every resistor value  
 - Check the orientation of every diode, transistor, LED and IC  
 - Have you installed the ICs?  
+- Have you loaded the Radio Music firmware (the hex file) onto the Teensy? 
 - Are you using inputs as outputs, or vice-versa? (This is a classic guitar pedal building mistake)
 - ![](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/BuildImages/pitchshift.png)    
 
