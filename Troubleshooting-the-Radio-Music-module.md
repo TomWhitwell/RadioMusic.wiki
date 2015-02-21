@@ -44,6 +44,8 @@ From left, as you look at the front of the completed module:
 - LED4 = R13 
 - LED5 (Reset LED) = R15  
 
+##HELP! Other things to check  
+- the83 had a module where the pots didn't do anything: "Underneath the teensy, I didn't cut one of the resistor leads short enough, and it was just barely coming into contact with one of the teensy headers. I was able to dig in there and clip it with my swiss army knife scissors, and now everything works!"  
 
 #Module FAQ
 
