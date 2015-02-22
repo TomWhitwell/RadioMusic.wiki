@@ -1,7 +1,5 @@
 ##Populating the boards
 
-Before you start, [here's a fantastic video of the process](https://www.youtube.com/watch?v=YBQ8w8Zmho4) (with mildly NSFW subliminal messages).  
- 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/48.jpg)  
 Tops of Rev 1 boards 
 
