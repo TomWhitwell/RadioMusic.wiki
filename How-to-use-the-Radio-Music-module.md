@@ -63,4 +63,4 @@ A positive clock here triggers the reset button. It should not trigger the bank 
 ###Output 
 This is a normal modular-level audio output.  
 - The output level is set by the trimmer on the back of the module  
-- The output is DC coupled  
+- The output is not DC-coupled
