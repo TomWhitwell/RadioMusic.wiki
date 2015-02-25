@@ -65,7 +65,7 @@ Congratulations. You're half way there.
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/34.jpg)  
 
 - NB: The Rev1 PCB silkscreen for the 78L05 regulator is WRONG - solder it in the other way around. 
-Note on the Rev2 Thonk Red PCBs the regulator silkscreen is fixed and CORRECT.
+Note on the Rev2 Thonk Red PCBs the regulator silkscreen is fixed and correct. If you can't find the 78L05 in the Thonk kit... it's pressed into the foam in the silver ESD packet.
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/31.jpg)
 Rev1 board Power Regulator Fix   
