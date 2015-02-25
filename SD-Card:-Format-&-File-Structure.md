@@ -24,6 +24,7 @@
 - Copy it onto a high quality SD card into the root, so when you open the card on your computer, you just see the folders.  
 - Don't put any other files onto the SD card; the module won't load.  The module should ignore the cruft that OSX creates on SD cards; trashes, spotlight files etc.  
 - Once you put the SD card into the module, it will create a settings.txt file, [which can be edited](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt).  
+- **MAXIMUM FILE LIMIT: You can add 75 files into each of the 16 folders. However, the module cannot handle more than about 330 files in total. This limit may be lifted with a future firmware upgrade.**  
 
 ## Free software for headerless .raw wav file conversion
 
