@@ -50,8 +50,8 @@ From left, as you look at the front of the completed module:
 
 ##My module worked fine with the demo files. I've put 400 samples onto an SD card, and now it won't work  
 - The firmware allows up to 75 files in each of 16 folders = 1,200 files.  
-- HOWEVER, the module will run out of RAM if it has to load more than around 350 files in total on the SD card. When this happens, the module completely fails to boot, and needs a power cycle to restart. 
-- It should be possible to lift this limitation in future firmware upgrade.  
+- HOWEVER, the way the module is currently coded means it will run out of RAM if it has to load more than around 350 filenames in total on the SD card. When this happens, the module completely fails to boot, and needs a power cycle to restart. 
+- It should be possible to lift this limitation in future firmware upgrade. See [issue #67](https://github.com/TomWhitwell/RadioMusic/issues/62)  
 
 #Module FAQ
 
