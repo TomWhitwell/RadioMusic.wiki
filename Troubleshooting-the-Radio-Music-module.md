@@ -95,3 +95,9 @@ Similarly, trying to play a converted 24 bit (or 8 bit) files will create strang
 
 ##Why does the module load files in folders in a strange random, but fixed, order?   
 - Eclectics replies: It looks like the order is just the FAT order. There are some utilities on mac and PC to physically rearrange the FAT on attached drives to sort files alphabetically. Perhaps that's the easiest solution?  
+
+##How to I reduce the noise floor on the module?  
+- This isn't a super hi-fi module. Playback is around 12 bits deep, and if you massively boost the output you may hear hum or hiss.  
+- You can minimise problems by maximising the signal level of your .raw files.  
+- Follow the [advice on creating raw files](https://github.com/TomWhitwell/RadioMusic/wiki/SD-Card%3A-Format-%26-File-Structure#creating-headerless-raw-wav-files-in-audacity) particularly around maximising the audio levels, and considering audio compression on the files.  
+- [This audio demonstrates](https://soundcloud.com/musicthing/noisefloor-test) the before and after - first, a very quiet file turned up, with a lot of noise, then the same file maximised.  
