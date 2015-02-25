@@ -106,3 +106,7 @@ Similarly, trying to play a converted 24 bit (or 8 bit) files will create strang
 - You can minimise problems by maximising the signal level of your .raw files.  
 - Follow the [advice on creating raw files](https://github.com/TomWhitwell/RadioMusic/wiki/SD-Card%3A-Format-%26-File-Structure#creating-headerless-raw-wav-files-in-audacity) particularly around maximising the audio levels, and considering audio compression on the files.  
 - [This audio demonstrates](https://soundcloud.com/musicthing/noisefloor-test) the before and after - first, a very quiet file turned up, with a lot of noise, then the same file maximised.  
+
+##What's the longest file that be played on the module? 
+- I haven't tested this, but I *think* the limitation might be the FAT32 format, which can hold files up to 4gb, which should be about 13 hours long in this format.  
+
