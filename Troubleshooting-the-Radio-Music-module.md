@@ -48,6 +48,11 @@ From left, as you look at the front of the completed module:
 - the83 had a module where the pots didn't do anything: "Underneath the teensy, I didn't cut one of the resistor leads short enough, and it was just barely coming into contact with one of the teensy headers. I was able to dig in there and clip it with my swiss army knife scissors, and now everything works!"  
 - Muncky had a dead module: "I thought I'd balls'd it somewhere, as could get no lights. Even reading the FAQ and the Teensy specific bit didn't give me a lightbulb moment. then realised eventually I just hadn't loaded the RadioMusic hex, having been so pleased with myself getting the blinks to work without a hitch...!"  
 
+##My module worked fine with the demo files. I've put 400 samples onto an SD card, and now it won't work  
+- The firmware allows up to 75 files in each of 16 folders = 1,200 files.  
+- HOWEVER, the module will run out of RAM if it has to load more than around 350 files in total on the SD card. When this happens, the module completely fails to boot, and needs a power cycle to restart. 
+- It should be possible to lift this limitation in future firmware upgrade.  
+
 #Module FAQ
 
 ##What does the RESET button do?   
