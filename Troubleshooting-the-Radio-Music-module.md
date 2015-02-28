@@ -47,11 +47,20 @@ From left, as you look at the front of the completed module:
 ##HELP! More troubleshooting tips from other makers   
 - the83 had a module where the pots didn't do anything: "Underneath the teensy, I didn't cut one of the resistor leads short enough, and it was just barely coming into contact with one of the teensy headers. I was able to dig in there and clip it with my swiss army knife scissors, and now everything works!"  
 - Muncky had a dead module: "I thought I'd balls'd it somewhere, as could get no lights. Even reading the FAQ and the Teensy specific bit didn't give me a lightbulb moment. then realised eventually I just hadn't loaded the RadioMusic hex, having been so pleased with myself getting the blinks to work without a hitch...!"  
+- Ras Thavas writes: "When he says stop working when get you tired, don't plunge ahead, because you're being given good advice! I soldered all my LEDS too short due to a combination of rushing things and tiredness. The good news is I learned to use solder wick and a solder sucker to regain a nice clean hole for replacement w/ new LEDs."   
+
 
 ##My module worked fine with the demo files. I've put 400 samples onto an SD card, and now it won't work  
 - The firmware allows up to 75 files in each of 16 folders = 1,200 files.  
 - HOWEVER, the way the module is currently coded means it will run out of RAM if it has to load more than around 350 filenames in total on the SD card. When this happens, the module completely fails to boot, and needs a power cycle to restart. 
 - It should be possible to lift this limitation in future firmware upgrade. See [issue #67](https://github.com/TomWhitwell/RadioMusic/issues/62)  
+
+##I'm having trouble using Teensy Loader on an older mac  
+- Ras Thavas writes: "For users of older Macs; First, the Teensy loader program says it'll work w OS X 10.5.8, but it's lying to you... Worked like a champ on 10.6."
+
+##I'm having trouble mounting a 32gb SD card using an old card reader  
+- Ras Thavas writes: "if you have an older passive card reader, it may not mount a 32 gig microSD, even if it works fine with smaller ones. Buy a newer card reader (approx. $15) and you're in business"  
+- TW: I have a cheap tiny SD-to-MicroSD card converter, which I put in the slot on the back of my iMac. It works about 30% of the time. My proper (still cheap) universal card reader (with an LED) works well every time.  
 
 #Module FAQ
 
@@ -109,4 +118,3 @@ Similarly, trying to play a converted 24 bit (or 8 bit) files will create strang
 
 ##What's the longest file that be played on the module? 
 - I haven't tested this, but I *think* the limitation might be the FAT32 format, which can hold files up to 4gb, which should be about 13 hours long in this format.  
-
