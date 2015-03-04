@@ -8,6 +8,7 @@
 ![](https://www.pjrc.com/teensy/linux_screenshot.png)
 
 1. Download the [Teensy Loader for OSX / Linux / Windows](https://www.pjrc.com/teensy/loader.html)
+1. You do not need Teensyduino or the Arduino environment to install firmware, only if you want to develop your own firmware. You only need Teensy Loader.  
 1. Install and follow the instructions for your version 
 1. Test that Loader system is working by installing the fast and slow Blink demo files on your Teensy and seeing the LED flashing
 1. If you have any trouble, check the [Teensy Troubleshooting](https://www.pjrc.com/teensy/troubleshoot.html) page. Make sure you have a proper USB cable, not a cheapo charging-only cable. Kindle cables work well! 
