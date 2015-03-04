@@ -8,7 +8,7 @@
 ![](https://www.pjrc.com/teensy/linux_screenshot.png)
 
 1. Download the [Teensy Loader for OSX / Linux / Windows](https://www.pjrc.com/teensy/loader.html)
-1. You do not need Teensyduino or the Arduino environment to install firmware, only if you want to develop your own firmware. You only need Teensy Loader.  
+1. To install firmware, you only need Teensy Loader. Teensyduino and the Arduino environment are NOT required until you want to write and compile your own firmware  
 1. Install and follow the instructions for your version 
 1. Test that Loader system is working by installing the fast and slow Blink demo files on your Teensy and seeing the LED flashing. Then you're ready to install the Radio Music .hex file. 
 1. To do that, download and install [Latest Radio Music Firmware Hex File](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/hex%20files/Latest/). 
