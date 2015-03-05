@@ -34,7 +34,7 @@ This is how you choose which file to play from the current folder. It works exac
 - Like real radio stations, the files continue to play in the background - they don't re-trigger each time you select a new station.  
 
 ###Start knob   
-This knob sets where the file will play from if you press the RESET button. **It does nothing until you press the 'Reset' button!**  
+This knob sets where the file will play from if you press the RESET button. **It does nothing until you press the 'Reset' button!** (This behaviour can be changed by [editing settings.txt](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt)  
 - It's quite a coarse control, with a resolution of 512 steps. So, if you have a 30 minute radio show, the smallest shift you can make will be around 3.5 seconds. If you're playing a 4 second loop, the control will be finer.  
 
 ###Reset button & LED 
@@ -63,4 +63,4 @@ A positive clock here triggers the reset button. It should not trigger the bank 
 ###Output 
 This is a normal modular-level audio output.  
 - The output level is set by the trimmer on the back of the module  
-- The output is not DC-coupled
+- The output is AC-coupled so cannot output control voltages
