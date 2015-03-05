@@ -51,4 +51,5 @@ Looping=1
 
 ###Looping  
 - If Looping is false (0) then files will only play once after they've been triggered.  
+- v1.2 and above: Looping=0 also disables the radio system. In normal use, the files appear to 'play in the background' as you skip between channels. With looping=0, this is disabled. Every time you move to a channel, it starts from the position set by the start control. This is more useful for drum-style sample triggering. 
 - This may have an impact on the hot-swapping system, please [report any issues](https://github.com/TomWhitwell/RadioMusic/issues).  
