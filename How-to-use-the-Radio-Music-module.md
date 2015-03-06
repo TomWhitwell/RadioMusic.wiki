@@ -6,6 +6,9 @@ Like a radio, this module works on a series of banks and stations. Each of the 1
 
 ##Detailed controls and displays 
 
+###Adding samples to the SD Card 
+- Full instructions and tools are in the [Setting up the SD Card](https://github.com/TomWhitwell/RadioMusic/wiki/SD-Card%3A-Format-%26-File-Structure) section.   
+
 ###Bank and meter LEDs  
 
 The LEDs at the top do two jobs. When audio is playing, they act as a simple VU meter. While choosing banks, they show the bank number in binary  
