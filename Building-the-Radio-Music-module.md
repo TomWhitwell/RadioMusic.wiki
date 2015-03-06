@@ -1,5 +1,7 @@
 ##Populating the boards
 
+Thanks to [cane creek](http://canecreek.co.uk/) for this [fantastic time lapse build video](https://www.youtube.com/watch?v=3PbvFx4qemQ), which is a good way to get an overview before you start. 
+
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/48.jpg)  
 Tops of Rev 1 boards 
 
