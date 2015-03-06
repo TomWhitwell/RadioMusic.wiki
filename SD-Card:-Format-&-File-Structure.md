@@ -31,6 +31,9 @@
 - Audacity - (Windows, Mac, Linux) - http://audacity.sourceforge.net/
 - Sbooth Max - Quick batch conversion (OSX)  - http://sbooth.org/Max/ 
 
+## A command-line tool made for converting files to Radio Music format 
+- [FormatRadio](https://github.com/apolakipso/FormatRadio) is a well documented tool by Apolakipso that downloads free samples and converts them into Radio Music formatted folders.   
+
 ## Creating headerless .raw wav files in Audacity 
 - Open your source file - i.e. a stereo MP3
 - Ensure Project Rate is set to 44100 (Bottom left hand corner of the screen) 
