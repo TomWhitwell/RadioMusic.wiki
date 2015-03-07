@@ -2,6 +2,12 @@
 
 - Please store alt firmwares [here in the Collateral folder](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/alt.firmware) and document them here. 
 
+##Loop Divider 
+- This is a version of the normal Radio Music firmware. The Channel knob, reset button and bank change are all as normal.  
+- But the Reset button becomes an OUTPUT, sending out pulses, and the Start pot controls the pulse speed.  
+- The pulses are (crudely) synchronised to the loop playing. i.e. with the Start pot at zero (7 o'clock) there is one pulse each time the loop restarts. As you turn the pot up, the repeat length is divided.  
+- It's easier to understand in [this video demo](https://www.youtube.com/watch?v=znC3cyozuME).  
+
 ##Sinesfun   
 - sinesfun.ino is a ludicrous 32-channel sinewave drone machine with tunings based on La Monte Young's well tuned piano. Just press the reset button to move to another chord. 
 
