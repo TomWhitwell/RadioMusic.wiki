@@ -16,6 +16,7 @@ There are three PCBs:
 - [Panel PCB Issue list](https://github.com/TomWhitwell/RadioMusic/issues?q=is%3Aissue+label%3A%22Panel+PCB%22+)
 
 ###Radio Music Front PCB Rev 1  
+_(not applicable to Thonk Red PCBs mistakenly labeled "Rev 1")_
 - Works well apart from one fatal error: 
     - Ground Error on R21 and R10 - must be fixed when building. [Details](https://github.com/TomWhitwell/RadioMusic/issues/24)  
 - These errors are not critical   
