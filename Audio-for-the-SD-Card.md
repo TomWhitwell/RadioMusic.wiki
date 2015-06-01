@@ -16,6 +16,8 @@ The following files take up just over 8gb on a SD Card.
 
 Use [WinRAR](http://www.rarlab.com/download.htm) in Windows or [UnrarX](http://www.unrarx.com/) in OSX to extract RAR archives.
 
+Handy cheat sheet reminder of the codes to print out: [Cheat Sheet PDF](https://github.com/TomWhitwell/RadioMusic/raw/master/Collateral/BuildImages/RadioMusicCheatSheet.pdf)  
+
 ##0 &#9675;&#9675;&#9675;&#9675; Broadcast Radio 
 A selection of 30 minute recordings, mainly taken from Internet Radio streams, October 2014.  
 MAROC.RAW | Radio Mars, Casablanca ([Link](http://radiomars.ma/ar/))  
