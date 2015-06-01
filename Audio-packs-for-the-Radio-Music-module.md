@@ -12,7 +12,7 @@ A very random selection of snatches of Gamelan music.
 [Instagram demo video](http://instagram.com/p/yPb-O9Dmeb/)  
 [Download .zip](https://dl.dropboxusercontent.com/u/1543473/RMGAMELAN.zip)  
 
-###Answer Phone - Tumblr (May 2015)
-by Answer Phone
-191 assorted Answering Machine recordings, cleaned up and organized from the [AnswerPhone Tumblr page] (http://answerphone.tumblr.com)
+###Answer Phone - Tumblr (May 2015)  
+by Answer Phone  
+191 assorted Answering Machine recordings, cleaned up and organized from the [AnswerPhone Tumblr page] (http://answerphone.tumblr.com)  
 [Download .zip](http://www.oomst.com/thonk/3rd-Party/AnswerPhoneCard1.zip)
