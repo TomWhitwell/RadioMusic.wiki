@@ -1,4 +1,4 @@
-#Troubleshooting 
+#Troubleshooting and FAQ
 
 ##Before doing anything else  
 - Take a break, ideally overnight. It might be something really obvious (on breadboard, I've often torn up a circuit that wasn't working, before realising the power wasn't switched on)  
