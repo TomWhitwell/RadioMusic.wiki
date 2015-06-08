@@ -118,3 +118,21 @@ Similarly, trying to play a converted 24 bit (or 8 bit) files will create strang
 
 ##What's the longest file that be played on the module? 
 - I haven't tested this, but I *think* the limitation might be the FAT32 format, which can hold files up to 4gb, which should be about 13 hours long in this format.  
+
+##Could the module ever have a 16bit DAC?   
+- Here's a really long and useful reply from Paul, Teensy Creator, on Muffs: 
+Using anything other than the 12 bit DAC involves hardware hacks and editing the source code. That's far from beginner-level, but it is at least possible if you have some modest electronics skills and you can use Arduino to edit the software.  
+The Teensy Audio Board has the SGTL5000 codec chip, which has a 16 bit stereo DAC output. It's very well supported by the Teensy Audio Library, so it's probably the easiest path to hacking the project. The SGTL5000 is a consumer grade chip, meant for low-power portable electronics. You can expect quality on par with high-end portable CD players (the cheap ones won't use a dedicated chip like SGLT5000). SNR is -100 dB and THD+N is -85 dB. I think it sounds great, but it's probably not going to win any audiophile awards.  
+The board uses pretty generic digital I2S signals, with MCLK output at 256X the sample rate (11.29 MHz). Nearly all audio DAC chips support this I2S format, so in theory you could build your own board with pretty much any DAC chip. Just use the AudioOutputI2S object in the Arduino code, which outputs master-mode I2S (all clocks are outputs from Teensy), and configure your DAC chip for I2S slave mode (all its clock pins as inputs).  
+Just yesterday, the audio library got Digital S/PDIF support. The S/PDIF signal is on Teensy pin 22. The required hardware is merely a $1 TOSLINK connector, to drive the optical cable. Details here:  
+https://www.oshpark.com/shared_projects/KcDBKHta  
+The forum discussion about development of the S/PDIF support is here. It's quite technical, but you don't need to worry about the encoding details... the library does all that for you now!  
+https://forum.pjrc.com/threads/28639-S-pdif  
+So another option would involve adding that $1 optical output jack, and then run an optical TOSLINK cable to whatever S/PDIF to analog converter you like. The awesome thing about optical output is you can avoid any ground loop problems, which are by far the worst issues (probably greater than one LSB of a 12 bit DAC in most projects).  
+To use S/PDIF, you'd need to update to the very latest audio library from github. In a month or two, it'll be the default in a new version of Teensyduino, but for now if you want the very latest, you'll need to manually install stuff. Then you'd edit the source code to add the AudioOutputSPDIF object and route the output signal to it.  
+Yet another option, which certainly isn't ready today, but might become mature enough to use "soon", is William Hollender's Super Audio Board. Here's the ongoing discussion:  
+https://forum.pjrc.com/threads/27215-24-bit-audio-boards  
+William's design is a "no compromise" approach worthy of audiophiles and being called professional quality. It's also quite complex and expensive.  
+I just got William's bare circuit board a few days ago. It's going to (hopefully) be soldered this week. I don't have any sort of definite time frame for when the Teensy Audio Library will support this new high-end hardware. But you can at least see from that thread progress is (slowly) being made.  
+When William's board becomes supported, I'll probably create code to enable that codec's noise shaped dithering for 16 bit mode as a first step. Later some limited support for 32 bit audio will be added... but using more than 16 bits will mean reworking the rest of the software using the library, so that'll be a pretty painful upgrade, software-wise. It's also pretty far off the horizon... but as you can see in that thread, it's in development and coming someday to the audio library.  
+Again, all this this is about the underlying audio library capabilities. To use any of this stuff, you'll need to modify the hardware AND fiddle with the software.
