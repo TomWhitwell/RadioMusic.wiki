@@ -5,6 +5,9 @@
 ##RM_Blink
 - This is the standard Arduino Hello World 'Blink' sketch, converted for the Radio Music module. Conversion in this case means changing the line "int led = 13;" into "int led = 3;" so the top left LED on the front panel blinks. 
 
+##RM_Bleep
+- This is an audio version of Blink. As well as flashing the LED, it sends a 440hz sine wave to the audio output. The code shows the minimum viable use of the [Teensy Audio Library](http://www.pjrc.com/teensy/td_libs_Audio.html) and was created using the [Teensy Audio System Design Tool](http://www.pjrc.com/teensy/gui). 
+
 ##Loop Divider 
 - This is a version of the normal Radio Music firmware. The Channel knob, reset button and bank change are all as normal.  
 - But the Reset button becomes an OUTPUT, sending out pulses, and the Start pot controls the pulse speed.  
