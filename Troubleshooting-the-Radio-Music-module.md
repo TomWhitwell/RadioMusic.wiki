@@ -48,6 +48,9 @@ From left, as you look at the front of the completed module:
 - the83 had a module where the pots didn't do anything: "Underneath the teensy, I didn't cut one of the resistor leads short enough, and it was just barely coming into contact with one of the teensy headers. I was able to dig in there and clip it with my swiss army knife scissors, and now everything works!"  
 - Muncky had a dead module: "I thought I'd balls'd it somewhere, as could get no lights. Even reading the FAQ and the Teensy specific bit didn't give me a lightbulb moment. then realised eventually I just hadn't loaded the RadioMusic hex, having been so pleased with myself getting the blinks to work without a hitch...!"  
 - Ras Thavas writes: "When he says stop working when get you tired, don't plunge ahead, because you're being given good advice! I soldered all my LEDS too short due to a combination of rushing things and tiredness. The good news is I learned to use solder wick and a solder sucker to regain a nice clean hole for replacement w/ new LEDs."   
+- Mylar Melodies writes: "I have a deformed radio music - appears to be fundamentally working (I can see VU meters working with the birdsong file loaded etc) but I'm just hearing square waves buzzing in output mixed with hyper distorted/mangled birdsong. Changing trimmer does change overall level but something's not right. Swapped the TL074 and made no diff. Weird. I'm listening to the output and occasionally it fades in with correct un-mangled audio."
+It was resolved "C1 & R5 were touching - they're so close I assumed they were ok/meant to be connected! might be worth spacing them a bit more"  
+
 
 
 ##My module worked fine with the demo files. I've put 400 samples onto an SD card, and now it won't work  
