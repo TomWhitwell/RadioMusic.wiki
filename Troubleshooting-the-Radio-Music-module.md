@@ -36,6 +36,9 @@ If Module Test is OK, but the module still doesn't work when you put RadioMusic1
 - You can 'right click' on the Raw button to choose 'download as' and grab the raw file 
 - Having trouble? Open the .hex file in a text editor. You should see a string of hex code: 10 E6 78 A5 etc. If it looks like HTML web source code, you've made a mistake.  
 
+##I get massive hum, no audio 
+Several users have reported issues related to grounding when using the module in a different case from your output mixer: https://github.com/TomWhitwell/RadioMusic/issues/50  
+
 ##Which LED goes with which resistor?  
 From left, as you look at the front of the completed module:  
 - LED1 = R11 
