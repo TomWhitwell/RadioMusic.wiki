@@ -2,6 +2,8 @@
 
 - Please store alt firmwares [here in the Collateral folder](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/alt.firmware) and document them here. 
 
+A whole bunch of alternative firmwares [being developed by James Carruthers over here](https://github.com/jamescarruthers/RadioMusicAltFirmware).  
+ 
 ##RM_Blink
 - This is the standard Arduino Hello World 'Blink' sketch, converted for the Radio Music module. Conversion in this case means changing the line "int led = 13;" into "int led = 3;" so the top left LED on the front panel blinks. 
 
