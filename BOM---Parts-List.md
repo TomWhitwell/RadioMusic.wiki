@@ -14,7 +14,7 @@ Button colours:
 - Black 611-D6R90LFS  
 
 Mouser Project 
-- [Makers](https://github.com/m-akers) writes: [Here is a fully tested Mouser Project with RED reset switch. It does not include Pots, Jacks or Teensy](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=FA4FD DB6F3) 
+- [Makers](https://github.com/m-akers) writes: [Here is a fully tested Mouser Project with RED reset switch. It does not include Pots, Jacks or Teensy](https://www.mouser.co.uk/ProjectManager/ProjectDetail.aspx?AccessID=FA4FDDB6F3) 
 
 **Previously it was stated that using 100k pots is ok, but it was found in testing that this could lead to CV instability.**
 
