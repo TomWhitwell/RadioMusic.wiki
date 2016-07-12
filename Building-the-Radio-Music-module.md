@@ -104,9 +104,10 @@ Read here - [Preparing the Teensy 3.1 for Radio Music](https://github.com/TomWhi
 ***
 
 - There are two ways to mount the Teensy: 
-    - The neatest and most secure is to solder it directly to the module
+    - The neatest and most secure is to solder it directly to the module.. however we only recommend this if you are very confident about your soldering! If you are not as confident then use female headers so the teensy can be easily removed to troubleshoot (see below).
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/19.jpg)  
     - But if you're worried about mounting a £20 module permanently, you can use female pin sockets to make a socket for the Teensy. Build the socket on the Teensy, then solder it into place on the module. Remove the Teensy before testing the module - be careful not to bend any pins.  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/18.jpg)  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/14.jpg)  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/15.jpg)  
+- Always remove the Teensy before performing desoldering or rework on the PCBs!
