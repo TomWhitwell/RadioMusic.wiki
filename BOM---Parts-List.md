@@ -25,7 +25,7 @@ Mouser Project
 | 1   |                      | 5 x 2 Power Header                         | SV1                          | 649-67997-210HLF                                |
 | 2   | 1N4001               | 1N4001 Diode                               | D5, D6                       | 512-1N4001                                      |
 | 1   | 50K                  | Bourns 3362P Trimmer                       | Output level                 | 652-3362P-1-503LF                               |
-| 1   | 78L05                | 78L05 TO92 5v 100ma voltage regulator      | IC3                          | 512-LM78L05ACZ                                  |
+| 1   | 78L05                | 78L05 TO92 5v 100ma voltage regulator      | IC1                          | 512-LM78L05ACZ                                  |
 | 2   | 50k Linear           | ALPHA 9mm Vertical pots (see note above on 100k pots)                   | CHANNEL-POT, TIME-POT        | Thonk, Bitsbox, Smallbear | 
 | 6   | BAT42                | BAT42 Schottky Diode (or other, or 1N4148) | D1, D2, D3, D4, D7, D8       | 78-BAT42-TAP                                    |
 | 2   | BL01RN1A             | BL01RN1A Ferrite Bead (or 10R Resistor)    | L1, L2                       | 81-BL01RN1A1D2B                                 |
