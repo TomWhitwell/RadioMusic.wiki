@@ -5,16 +5,16 @@
 - Some of this material is recorded off-air from internet radio stations in languages that I don’t speak - my apologies if any material is offensive or inappropriate. Some of the material in English also includes strong language and crazy or offensive ideas.  
 - **Everything I know about these files is on this page**. If you write to me to ask for more information, license details, contacts or anything else, I will not be able to answer.  
 
-The following files take up just over 8gb on a SD Card.  
+The following files take up just over 8gb on a SD Card. The mirrors are all duplicates, pick the one nearest to your location.
 
-- [Mirror 1 (Google Docs, no Password)](https://drive.google.com/file/d/0B1xKijOXeIWqWFVYQzZpUzRZRFk/view)  
-- [Mirror 2 (California, HTTP, Dreamhost, .rar compressed to 4.9gb)](http://thonk.rakumin.org/)  
-- [Mirror 3 (Switzerland, .rar compressed to 4.9gb, direct link to file)](http://infinitesimal.eu/files/16gb%20Disk.rar)
-- [Mirror 4 (Washington DC, HTTP, 4.9gb .rar)](http://www.oomst.com/thonk/16gb%20Disk.rar)
-- [Mirror 5 (Houston TX, HTTP, 4.9GB .RAR)] (http://www.tsyklon.com/thonk/16gb-Disk.rar)
+- [Audio Bundle, 8GB - Mirror 1 (Google Docs, no Password)](https://drive.google.com/file/d/0B1xKijOXeIWqWFVYQzZpUzRZRFk/view)  
+- [Audio Bundle, 8GB - Mirror 2 (California, HTTP, Dreamhost, .rar compressed to 4.9gb)](http://thonk.rakumin.org/)  
+- [Audio Bundle, 8GB - Mirror 3 (Switzerland, .rar compressed to 4.9gb, direct link to file)](http://infinitesimal.eu/files/16gb%20Disk.rar)
+- [Audio Bundle, 8GB - Mirror 4 (Washington DC, HTTP, 4.9gb .rar)](http://www.oomst.com/thonk/16gb%20Disk.rar)
+- [Audio Bundle, 8GB - Mirror 5 (Houston TX, HTTP, 4.9GB .RAR)] (http://www.tsyklon.com/thonk/16gb-Disk.rar)
 - Individual folder .zip file links: [0](https://www.dropbox.com/s/pf3silvip400c33/0.zip?dl=0), [1](https://www.dropbox.com/s/ikv9wh0ixsj2ol3/1.zip?dl=0), [2](https://www.dropbox.com/s/j2rf5apggcyj8m1/2.zip?dl=0), [3](https://www.dropbox.com/s/y5txw143h98hy88/3.zip?dl=0), [4](https://www.dropbox.com/s/c3r3ijbmysao29p/4.zip?dl=0), [5](https://www.dropbox.com/s/4ecmdsybcdmskuc/5.zip?dl=0), [6](https://www.dropbox.com/s/j4tv9iplfh5t8i5/6.zip?dl=0), [7](https://www.dropbox.com/s/o1g57d8kwm54v28/7.zip?dl=0), [8](https://www.dropbox.com/s/k7744u7j01c8nv2/8.zip?dl=0), [9](https://www.dropbox.com/s/iwoceykdt8cgxxg/9.zip?dl=0), [10](https://www.dropbox.com/s/7opite5wclldenl/10.zip?dl=0), [11-15](https://www.dropbox.com/s/vtiwukwikxzba2a/11-15.zip?dl=0), 
 
-[Download audio bundle, 8gb .zip file](https://www.dropbox.com/s/y6007eluzhwd3w2/16gb%20Disk%2023-11-14.zip?dl=0) (Try the several mirrors above first, which don't require a password).  
+[Download audio bundle, 8gb .zip file](https://www.dropbox.com/s/y6007eluzhwd3w2/16gb%20Disk%2023-11-14.zip?dl=0) (Try one of the several mirrors above first, which don't require a password).  
 
 Use [WinRAR](http://www.rarlab.com/download.htm) in Windows or [UnrarX](http://www.unrarx.com/) in OSX to extract RAR archives.
 
