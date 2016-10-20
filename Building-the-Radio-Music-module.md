@@ -33,7 +33,8 @@ Fixing the ground bug on the Rev1 boards.
     - Make sure the flat edge on the button matches the flat edge on the PCB silkscreen. 
     - Metal shaft Alpha pots will give a stronger module than the pots used in this prototype. Remove the locating pins on the front of the pots, if you have them. 
 
-![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/43.jpg)  
+![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/button.jpg)
+  
 Adding larger components 
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/41.jpg)  
