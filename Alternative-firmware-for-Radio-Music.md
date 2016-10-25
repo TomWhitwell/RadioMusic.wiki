@@ -1,5 +1,7 @@
 ##Alternative firmware for the Radio Music Module   
 
+Learn more about Alternative Firmware for Radio Music in [this great video from Voltage Control Lab](https://youtu.be/PAdvAgUA8U8).
+
 - Please store alt firmwares [here in the Collateral folder](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/alt.firmware) and document them here. 
 
 A whole bunch of alternative firmwares [being developed by James Carruthers over here](https://github.com/jamescarruthers/RadioMusicAltFirmware).  
