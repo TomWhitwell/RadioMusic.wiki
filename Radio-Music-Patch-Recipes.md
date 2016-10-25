@@ -42,4 +42,7 @@
 
 ####Extra Sauce  
 - Everything in the patch is CV controllable - direction, sample speed (oscillator frequency) etc.  
+
+##Radio Music Drum Machine  
+[This video from Voltage Control Lab](https://www.youtube.com/watch?v=_H19SrmdrN8) explains how to use your Radio Music as a drum machine. 
  
