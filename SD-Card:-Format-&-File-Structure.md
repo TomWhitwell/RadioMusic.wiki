@@ -1,4 +1,7 @@
 ## Setting up files on the Micro SD Card 
+
+Learn more about setting up the Micro SD card for Radio Music in [this great video from Voltage Control Lab](https://youtu.be/bnpQtR3-qWc)  
+
 - Use decent branded SD Cards from a reputable supplier. For a few quid, cheapo cards aren't worth the trouble. I've had good results with Sandisk Ultra and Kingston cards, both from Amazon. At the time of writing, a 32gb Sandisk Ultra is £20, a 16gb Kingston is £5.50. 
 - SD Card can be Fat16 or Fat32 formatted. Most SD cards come Fat32 formatted, so you don't need to do anything 
 - They can be up to 32gb 
