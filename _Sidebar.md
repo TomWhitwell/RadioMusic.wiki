@@ -1,7 +1,7 @@
 ![](http://musicthing.co.uk/modular/wp-content/uploads/2013/10/mtm-logo_200.png)
 ##Building the module 
 1. [[Parts List|BOM---Parts-List]]
-1. [[Preparing your Teensy 3.1|Preparing-the-Teensy-3.1]]
+1. [[Preparing your Teensy 3.1|Preparing-the-Teensy]]
 1. [[Formatting and setting up the SD Card|SD-Card:-Format-&-File-Structure]]  
 1. [[Building the module|Building-the-Radio-Music-module]]
 1. [[Testing and calibration|Testing-and-calibrating-the-Radio-Music-module]]
