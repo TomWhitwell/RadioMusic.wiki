@@ -26,8 +26,7 @@ Temporary link to [zipped version of the Hex file here] (https://dl.dropboxuserc
 ###Cut the USB power trace
 - You only need to cut the trace if you will ever want to have computer + modular power *at the same time* (like if you need to update firmware after soldering in the Teensy without a socket or if you want to update the firmware while the teensy is installed in the module).
 - When installing a Teensy with external power, you need to cut the tiny power trace between these pads on the underside of the board. The stock board is fully powered over USB. 
-- Just cut the trace, and use a multimeter to check there is no longer any connection between the pads 
-![Where to cut](http://www.teensypi.com/wp-content/gallery/teensy3-0/dynamic/teensy3_0cut-nggid013-ngg0dyn-0x0x100-00f0w010c010r110f110r010t010.png)  
+- Just cut the trace, and use a multimeter to check there is no longer any connection between the pads  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/27.jpg)  
 
 
