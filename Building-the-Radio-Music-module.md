@@ -100,7 +100,8 @@ Congratulations. You're nearly done.
 
 **Remember to prepare the teensy first before soldering or mounting**
 
-Read here - [Preparing the Teensy 3.1 for Radio Music](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy-3.1)
+Read here - [Preparing the Teensy
+](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy)
 
 ***
 
