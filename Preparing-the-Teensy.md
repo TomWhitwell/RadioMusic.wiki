@@ -14,7 +14,8 @@ This guide is applicable to both RADIO MUSIC and CHORD ORGAN
 1. Install and follow the instructions for your version 
 1. Test that Loader system is working by installing the fast and slow Blink demo files on your Teensy and seeing the LED flashing. Then you're ready to install the Radio Music .hex file. 
 1. To do that, download and install [Latest Radio Music Firmware Hex File](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/hex%20files/Latest/). 
-Temporary link to [zipped version of the Hex file here] (https://dl.dropboxusercontent.com/u/4111086/RadioMusic1_1.cpp.hex.zip) **<- Zip is friendlier if you're not a Github ninja.**
+[zipped version of the Radio Music Hex file here] (https://dl.dropboxusercontent.com/u/4111086/RadioMusic1_1.cpp.hex.zip) **<- Zip is friendlier if you're not a Github ninja.**
+[zipped version of the Chord Organ Hex file here] (https://www.thonk.co.uk/wp-content/uploads/2017/03/Chord-Organ.ino_.hex_.zip) **<- Zip is friendlier if you're not a Github ninja.**
 1. In Teensy Loader, go to File/Open Hex File and open the unzipped Radio Music hex file (ending .hex). Then just press the button on your Teensy and it will load into the chip. 
 1. If you have any trouble, check the [Teensy Troubleshooting](https://www.pjrc.com/teensy/troubleshoot.html) page. Make sure you have a proper USB cable, not a cheapo charging-only cable. Kindle cables work well! 
 1. Other problems? Check the [troubleshooting page](https://github.com/TomWhitwell/RadioMusic/wiki/Troubleshooting-the-Radio-Music-module). 
