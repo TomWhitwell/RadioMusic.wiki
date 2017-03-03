@@ -1,3 +1,5 @@
+This guide is applicable to both RADIO MUSIC and CHORD ORGAN
+
 ##Software 
 - It's easiest to burn the firmware before you do anything else
 - Out of the box, the Teensy can be powered over USB, but later we'll disable USB power before installing it in the module. 
