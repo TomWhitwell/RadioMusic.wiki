@@ -13,7 +13,7 @@ This guide is applicable to both RADIO MUSIC and CHORD ORGAN
 1. To install firmware, you only need Teensy Loader. Teensyduino and the Arduino environment are NOT required until you want to write and compile your own firmware  
 1. Install and follow the instructions for your version 
 1. Test that Loader system is working by installing the fast and slow Blink demo files on your Teensy and seeing the LED flashing. Then you're ready to install the Radio Music .hex file. 
-1. To do that, download and install [Latest Radio Music Firmware Hex File](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/hex%20files/Latest/). 
+1. To do that, download and install [Latest Radio Music Firmware Hex File](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/hex%20files/Latest/) or [Latest Chord Organ Firmware Hex File](https://github.com/TomWhitwell/chord-organ).
 
 [zipped version of the Radio Music Hex file here] (https://dl.dropboxusercontent.com/u/4111086/RadioMusic1_1.cpp.hex.zip) **<- Zip is friendlier if you're not a Github ninja.**
 
