@@ -65,3 +65,7 @@ The older names for crossfade options in the settings file have been update to b
 
 1. mute is now crossfade : 1 or 0
 2. declick is now crossfadeTime : Time in milliseconds e.g. 200
+
+# Troubleshooting
+
+If no valid audio files are found when the module starts the LEDs will flash rapidly in sequence. After 3 seconds the module will reboot itself to allow you to replace the SD card without having to power cycle the module.
