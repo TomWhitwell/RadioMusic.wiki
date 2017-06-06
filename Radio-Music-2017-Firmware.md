@@ -15,7 +15,7 @@
 
 ## Standard Mode (default configuration)
 
-In the standard 'Radio' mode the Radio Music 2017 Firmware will now play 44 khz 16 bit Mono wav files.
+In the standard 'Radio' mode the Radio Music 2017 Firmware will now play 44 khz 16 bit Mono wav files as well as .raw files. .raw files will be interpreted as 44 khz 16 bit Mono.
 
 ## Any Audio Files ( anyAudioFiles=1 )
 
