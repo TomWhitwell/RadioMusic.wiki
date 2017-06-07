@@ -69,3 +69,5 @@ The older names for crossfade options in the settings file have been update to b
 # Troubleshooting
 
 If no valid audio files are found when the module starts the LEDs will flash rapidly in sequence. After 3 seconds the module will reboot itself to allow you to replace the SD card without having to power cycle the module.
+
+If no SD card is detected the lights will flash slowly in sequence and the module will reboot after each cycle.
