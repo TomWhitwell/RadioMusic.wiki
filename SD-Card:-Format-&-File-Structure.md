@@ -12,22 +12,23 @@ Learn more about setting up the Micro SD card for Radio Music in [this great vid
     - 44.1 kHz 
     - Headerless Wav files 
     - using the .raw suffix 
+- NOTE : If you use the 2017 Firmware you do not need to convert your files to .raw, .wav files are supported.
 - The module can read up to 16 folders in the top level directory of the SD card
 - Subdirectories will be ignored, folders beyond 16 may cause a crash 
 - Each folder becomes a bank on the module 
 - Banks are filled in ?? order [I still haven't worked out how this works] 
-- Each folder can contain up to 75 files. More files make it harder to accurately select the files with the knob or control voltage 
+- Each folder can contain up to 48 files. More files make it harder to accurately select the files with the knob or control voltage. Older firmwares (before 2017 version) support 75 files per directory.
 
 ##SD Card Folder Structure  
 ![](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/BuildImages/FILESTRUCTURE.png)  
 - The card should be structured as 16 folders, named "0", "1", "2" etc (without the quote marks)  
-- Inside the folders, files can be named however you like, but must be in 8:3 format: NOISE.RAW, GOAT.RAW, HPSCHD.RAW  
+- Inside the folders, files can be named however you like. Firmwares before the 2017 version required filenames to be in 8:3 format: NOISE.RAW, GOAT.RAW, HPSCHD.RAW. This is no longer the case with the 2017 firmware.
 - Rather than explaining it, or messing about with the 20gb+ standard library, the easiest thing is to download this: [Empty SD Card File Format](https://github.com/TomWhitwell/RadioMusic/raw/master/Collateral/ModuleTest/SD_Blank.zip)
 - It's not actually empty; each bank contains birdsong & vinyl sounds, and the final bank contains test tones (so it's 19mb download)  
 - Copy it onto a high quality SD card into the root, so when you open the card on your computer, you just see the folders.  
 - Don't put any other files onto the SD card; the module won't load.  The module should ignore the cruft that OSX creates on SD cards; trashes, spotlight files etc.  
 - Once you put the SD card into the module, it will create a settings.txt file, [which can be edited](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt).  
-- **MAXIMUM FILE LIMIT: You can add 75 files into each of the 16 folders. However, the module cannot handle more than about 330 files in total. This limit may be lifted with a future firmware upgrade.**  
+- **MAXIMUM FILE LIMIT: You can add 48 files into each of the 16 folders. However, the module cannot handle more than about 330 files in total. This limit may be lifted with a future firmware upgrade.**  
 
 ## Free software for headerless .raw wav file conversion
 
@@ -62,7 +63,5 @@ Learn more about setting up the Micro SD card for Radio Music in [this great vid
 
 
 ### Backlog 
-- Load normal Wav files
-- Automatically handle different bit depths / sample rates 
 - Load compressed mp3/flac files 
     - This from Paul Stoffregen "Just wanted to let you know Frank B is working on porting the Real Netwoks Helix MP3 code. Already a couple people have managed to get their Teensy to play MP3 files. The code is still pretty rough, but at least it is possible. However, seeking in MP3 is tricky. The data is stored in 26 millisecond overlapping blocks, which isn't nearly as nice to work with as uncompressed audio. It also tends to eat up chunks of CPU time every 26 ms, which might add some noticeable latency."
