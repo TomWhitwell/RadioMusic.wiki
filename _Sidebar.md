@@ -15,6 +15,7 @@
 1. [[Audio packs to download|Audio-packs-for-the-Radio-Music-module]]  
 1. [[Patch Recipes|Radio-Music-Patch-Recipes]]  
 1. [[How to tweak your module by editing the settings.txt file|Customise-your-module:-Editing-settings.txt]]  
+1. [[Guide to the 2017 Firmware|Radio-Music-2017-Firmware]]
 
 ##Hacking and expanding the module 
 1. [[Reprogramming the module|Reprogramming-the-module]]  
