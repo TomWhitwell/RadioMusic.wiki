@@ -3,6 +3,7 @@
 - If no file is found, it will create one on the card, with the default settings  
 - By editing settings.txt you can change how the module responds and behaves in quite significant ways
 - The file is a simple text file you can open in any text editor. Change the numbers to change the behaviour of the module.  
+- If you use the 2017 firmware there is a [settings generator application](http://polyfather.com/radio_music/) available. NOTE : The settings.txt from the application is NOT backwards compatible with older firmwares BUT existing settings files can be used with the newer firmware. Please see the [guide to the 2017 firmware](https://github.com/TomWhitwell/RadioMusic/wiki/Radio-Music-2017-Firmware) for more details.
 - If you have any trouble, just delete the settings.txt file. The module will create a new one according to the defaults, which are: 
 
 ```
