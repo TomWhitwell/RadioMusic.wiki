@@ -1,5 +1,7 @@
 ## Alternative firmware for the Radio Music Module   
 
+The most obvious [alternative firmware for Radio Music is Chord Organ](https://medium.com/music-thing-modular-notes/chord-organ-the-easiest-way-to-get-simple-chords-from-a-modular-synth-2f48684fdb9a), which turns your RM into an 8 voice polyphonic oscillator. 
+
 Learn more about Alternative Firmware for Radio Music in [this great video from Voltage Control Lab](https://youtu.be/PAdvAgUA8U8).
 
 - Please store alt firmwares [here in the Collateral folder](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/alt.firmware) and document them here. 
