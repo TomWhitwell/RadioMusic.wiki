@@ -1,11 +1,11 @@
 This guide is applicable to both RADIO MUSIC and CHORD ORGAN
 
-##Software 
+## Software 
 - It's easiest to burn the firmware before you do anything else
 - Out of the box, the Teensy can be powered over USB, but later we'll disable USB power before installing it in the module. 
 - It's still easy to reprogram the Teensy when the module is complete, but it requires modular power as well as the USB cable, which can be fiddly.  
 
-###How to install the Firmware  
+### How to install the Firmware  
 ![](https://www.pjrc.com/teensy/mac_screenshot.png)
 ![](https://www.pjrc.com/teensy/linux_screenshot.png)
 
@@ -23,12 +23,12 @@ This guide is applicable to both RADIO MUSIC and CHORD ORGAN
 1. Other problems? Check the [troubleshooting page](https://github.com/TomWhitwell/RadioMusic/wiki/Troubleshooting-the-Radio-Music-module). 
 
 
-##Hardware  
+## Hardware  
 - The Teensy3.1 is a tiny board that normally comes without any pins
 - There are a couple of things to do before installing it on the module
 - If you are a little out of practice with your soldering you may want to leave these steps until after the main build - [Radio Music Build Document](http://github.com/TomWhitwell/RadioMusic/wiki/Building-the-Radio-Music-module).
 
-###Cut the USB power trace
+### Cut the USB power trace
 - You only need to cut the trace if you will ever want to have computer + modular power *at the same time* (like if you need to update firmware after soldering in the Teensy without a socket or if you want to update the firmware while the teensy is installed in the module).
 - When installing a Teensy with external power, you need to cut the tiny power trace between these pads on the underside of the board. The stock board is fully powered over USB. 
 - Just cut the trace, and use a multimeter to check there is no longer any connection between the pads  
@@ -36,7 +36,7 @@ This guide is applicable to both RADIO MUSIC and CHORD ORGAN
 
 
 
-###Adding the pins 
+### Adding the pins 
 - This module requires the Teensy to have 29 pins attached  
 - These go down both sides, with one extra pin in A14/DAC (so the sound can get out!) 
 - If your module came with pins around all three sides, that's fine. 

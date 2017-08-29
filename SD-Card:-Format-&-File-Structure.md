@@ -19,7 +19,7 @@ Learn more about setting up the Micro SD card for Radio Music in [this great vid
 - Banks are filled in ?? order [I still haven't worked out how this works] 
 - Each folder can contain up to 48 files. More files make it harder to accurately select the files with the knob or control voltage. Older firmwares (before 2017 version) support 75 files per directory.
 
-##SD Card Folder Structure  
+## SD Card Folder Structure  
 ![](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/BuildImages/FILESTRUCTURE.png)  
 - The card should be structured as 16 folders, named "0", "1", "2" etc (without the quote marks)  
 - Inside the folders, files can be named however you like. Firmwares before the 2017 version required filenames to be in 8:3 format: NOISE.RAW, GOAT.RAW, HPSCHD.RAW. This is no longer the case with the 2017 firmware.
@@ -53,7 +53,7 @@ Learn more about setting up the Micro SD card for Radio Music in [this great vid
     - Encoding: "Signed 16-bit PCM" 
     - The resulting file will have a .raw suffix. You can't double click to open it again in Audacity, you have to use File / Import / Import Raw Data 
 
-##Copying files in OSX Terminal  
+## Copying files in OSX Terminal  
 - You may find it easier to copy huge files using Terminal, rather than dragging and dropping in Finder.   
 - rsync is a useful command, if you have a local set of folders that you want to copy onto an SD Card and keep it sync.  
 

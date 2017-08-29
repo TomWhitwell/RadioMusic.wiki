@@ -1,4 +1,4 @@
-##Test the power supply 
+## Test the power supply 
 - Remove the Teensy, don't install the TL074 yet 
 - Check the diodes and electrolytic capacitors are all aligned the right way
 - Inspect all the solder points on the board - I often find I've missed a pin somewhere. 
@@ -13,7 +13,7 @@
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/04.jpg)  
 
 
-##Finish Assembly 
+## Finish Assembly 
 - Add the TL074 IC (NB, that IC is 'upside down' - pin 1 is towards the two polybox capacitors ) 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/03.jpg)  
 - Add the Teensy, with the [firmware in place](Preparing-the-Teensy-3.1).
@@ -21,7 +21,7 @@
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/01.jpg)  
 
 
-##Calibration 
+## Calibration 
 - Connect the power header and a patch cable to your modular output
 - The trimmer on the back sets the output volume - adjust to your needs to avoid distortion  
 

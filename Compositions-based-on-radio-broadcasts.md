@@ -1,4 +1,4 @@
-##John Cage 
+## John Cage 
 
 "At one point, Cage rose up from below the stage on a hydraulic platform playing the piano. People were furious. I was flabbergasted. He used a radio as one of his instruments, too. At one moment he turned it on and got the voice of the Pope asking for peace in the world. It was a wonderful moment. One man strode down the aisle with a cane. He hit the piano and said, “Now I am a composer!” I guess you could say that concert blew my mind. I stopped writing music for a year."  *Alvin Lucier, [Music 109](http://monoskop.org/log/?p=12720)*
 
@@ -33,16 +33,16 @@ Anything that I happened to hear. I didn't myself turn on a radio to listen to i
 - Speech 1955, for news reader and 5 radios (November 1955)
 - Radio Music, for 1 to 8 performers using radios (May 1956)
 
-##John Cage & Don Buchla
+## John Cage & Don Buchla
 "Well, [David] Tudor was one of my first customers. Cage and Tudor visited me at my studio in Berkeley and I remember that occasion. My studio at that time was ten feet wide and I worked out on the sidewalk. It was so crowded in there we hauled the workbench out on the sidewalk on good days and set up my oscilloscope and worked out there.   Cage came by and for voltage control I had hooked up my keyboard to an FM module that I'd built, a little module that was an FM receiver and I could play stations on it because I had one of the first varactor tuned FMs. Cage, as you can imagine was, just enormously interested in the fact that I could tune each key to a station and then proceeded to play the radio. I had already met Cage while putting together some of his pieces that involved perhaps multiple radios, phonographs and so on"  
 *Don Buchla, from an [interview transcript at the Vasulka archive](http://www.vasulka.org/archive/RightsIntrvwInstitMediaPolicies/IntrvwInstitKaldron/61/BuchlaTranscription.pdf)* 
 
 
-##Karlheinz Stockhausen 
+## Karlheinz Stockhausen 
 - Kurzwellen (Short Waves), for six players with shortwave receivers and live electronics (1968): "For Cage, the type of radio is a matter of indifference, since their purpose is merely to fill in prescribed time units with any sort of sound at all. Stockhausen, on the other hand, prescribed short-wave receivers because of their capability of bringing in broadcasts from far away, and for the rich variety of available sounds. These sounds are also not used indiscriminately: the performers are to search for and select only materials suitable for improvisational transformations.
 - For the Beethoven bicentennial in 1970, Stockhausen created a version of Kurzwellen that supposed a special case in which all radio stations just happened to be broadcasting material by Beethoven. This version is known variously as Kurzwellen mit Beethoven, Kurzwellen mit Beethoven-Musik, Stockhoven-Beethausen, and Opus 1970 (Hopp 1998, 263). In order to produce this situation, Stockhausen replaced the radios with four different tape collages of excerpts from Beethoven compositions interspersed with readings (by Stockhausen) from the Heiligenstadt Testament, subjected to a variety of electronic transformations to simulate the effect of short-wave transmissions. These tapes could be "tuned in and out" by the performers, just like radio transmissions."
  
-##Other inspiration
+## Other inspiration
 
 - Alvin Lucier talking about Morton Feldman: "He told me once that he got the idea for this piece while sitting on the beach at Far Rockaway, Long Island. Occasionally the wind would blow sounds his way, fragments of conversations, music from transistor radios. You’ve had that experience haven’t you? It’s just beautiful when a little sound comes to you on the wind."  
 - Brian Eno recorded US radio broadcasts to use on My Life in the Bush of Ghosts  

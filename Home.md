@@ -1,6 +1,6 @@
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/00.jpg)  
 
-##Building the module 
+## Building the module 
 1. [[Parts List|BOM---Parts-List]]
 1. [[Preparing the Teensy]]
 1. [[Formatting and setting up the SD Card|SD-Card:-Format-&-File-Structure]]  
@@ -11,7 +11,7 @@
 1. [[Schematics|Rev-2-Schematics]]  
 
 
-##Using the module 
+## Using the module 
 1. [[How to use the Radio Music module|How-to-use-the-Radio-Music-module]]
 1. [[Suggested audio files for the SD Card|Audio-for-the-SD-Card]]
 1. [[Audio packs to download|Audio-packs-for-the-Radio-Music-module]]  
@@ -20,11 +20,11 @@
 
 
 
-##Hacking and expanding the module 
+## Hacking and expanding the module 
 1. [[Reprogramming the module|Reprogramming-the-module]]  
 1. [[Alternative firmware for Radio Music|Alternative-firmware-for-Radio-Music]]  
 
-##Background
+## Background
 1. [[John Cage, Stockhausen and music from radio|Compositions-based-on-radio-broadcasts]]
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/cage.jpg)

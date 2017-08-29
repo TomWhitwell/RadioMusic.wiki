@@ -1,4 +1,4 @@
-##Modifying the firmware  
+## Modifying the firmware  
 - The firmware is a tabbed standard Arduino file including RadioMusic, Helpers, Interface  
 - To compile it, you will need modified versions of 
     - SD.cpp (found in the main Arduino package)  
@@ -7,7 +7,7 @@
 - The modified versions are [here]( https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/Edited%20teensy%20files)  
  
 
-##Rewriting the firmware
+## Rewriting the firmware
 It's quite possible to rewrite the module firmware using the [Teensy Audio Library](http://www.pjrc.com/teensy/td_libs_Audio.html), which is very powerful - it's easy to synthesise dozens of sines or do various audio effects. 
 - The Audio out is the on-board DAC (pin A14) and is AC Coupled 
 - The pots are analog inputs A9 and A7

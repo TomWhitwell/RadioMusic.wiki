@@ -1,4 +1,4 @@
-##Populating the boards
+## Populating the boards
 
 Thanks to [cane creek](http://canecreek.co.uk/) for this [fantastic time lapse build video](https://www.youtube.com/watch?v=3PbvFx4qemQ), which is a good way to get an overview of the whole process before you start. 
 
@@ -8,7 +8,7 @@ Tops of Rev 1 boards
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/47.jpg)  
 Bottoms of Rev 1 boards 
 
-###Front Board 
+### Front Board 
 - The front board is the one with the sockets and pots on it
 - The top of the board is the side with the sockets, the bottom of the board has the big logo 
 - All the components apart from the pin headers go on the top of the board (so you solder on the bottom) 
@@ -55,7 +55,7 @@ Ensure the button base is flush with the PCB
 
 Congratulations. You're half way there. 
  
-###Back Board 
+### Back Board 
 - The back board is the one with the Teensy and the power header on it 
 - The top of the board is the ferrite beads and the TL074 IC. The bottom of the board has a logo, the Teensy and the power connector. 
 - Install the ferrites, resistors and diodes first, being careful to get the diodes the right way around. The big black 1N4001 diodes go at the top of the board in the power supply section. The little glass BAT42 diodes are behind the Teensy at the bottom. 
@@ -96,7 +96,7 @@ Rev1 board Power Regulator Fix
 
 Congratulations. You're nearly done.  
 
-##Mounting the Teensy 
+## Mounting the Teensy 
 
 **Remember to prepare the teensy first before soldering or mounting**
 

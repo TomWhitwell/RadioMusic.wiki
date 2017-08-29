@@ -1,4 +1,4 @@
-###Nagra Loops  
+### Nagra Loops  
 by Tom Whitwell  
 Here's a selection of very poorly spliced tape loops recorded from a Nagra reel-to-reel. Each loop is recorded at two speeds, backwards and forwards.  
 [![](https://i3.sndcdn.com/artworks-000104378985-j2go42-t200x200.jpg)](https://soundcloud.com/musicthing/radio-music-nagra-tape-loops-library) 
@@ -6,13 +6,13 @@ Here's a selection of very poorly spliced tape loops recorded from a Nagra reel-
 [Soundcloud audio demo](https://soundcloud.com/musicthing/radio-music-nagra-tape-loops-library)  
 [Download .zip](https://github.com/TomWhitwell/RadioMusic/raw/master/Collateral/Audio/MTM_Tape_Loops.zip) 
 
-###Gamelan Radio  
+### Gamelan Radio  
 by Tom Whitwell   
 A very random selection of snatches of Gamelan music.  
 [Instagram demo video](http://instagram.com/p/yPb-O9Dmeb/)  
 [Download .zip](https://dl.dropboxusercontent.com/u/1543473/RMGAMELAN.zip)  
 
-###Answer Phone - Tumblr (May 2015)  
+### Answer Phone - Tumblr (May 2015)  
 by Answer Phone  
 191 assorted Answering Machine recordings, cleaned up and organized from the [AnswerPhone Tumblr page] (http://answerphone.tumblr.com)  
 [Download .zip](http://www.oomst.com/thonk/3rd-Party/AnswerPhoneCard1.zip)
