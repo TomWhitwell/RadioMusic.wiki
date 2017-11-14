@@ -58,7 +58,7 @@ Congratulations. You're half way there.
 ### Back Board 
 - The back board is the one with the Teensy and the power header on it 
 - The top of the board is the ferrite beads and the TL074 IC. The bottom of the board has a logo, the Teensy and the power connector. 
-- Install the ferrites, resistors and diodes first, being careful to get the diodes the right way around. The big black 1N4001 diodes go at the top of the board in the power supply section. The little glass BAT42 diodes are behind the Teensy at the bottom. 
+- Install the ferrites, resistors and diodes first, being careful to get the diodes the right way around. The big black 1N4001 diodes go at the top of the board in the power supply section. The little glass BAT42 diodes are behind the Teensy at the bottom. (Note the BAT42 diodes are sometimes blue/black instead of orange/black)
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/35.jpg)  
 
