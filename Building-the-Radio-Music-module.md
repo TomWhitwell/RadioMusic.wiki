@@ -113,3 +113,15 @@ Read here - [Preparing the Teensy
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/14.jpg)  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/15.jpg)  
 - Always remove the Teensy before performing desoldering or rework on the PCBs!
+
+## Fix the distortion issue on PCB rev2 (Red Thonk)
+See this issue: https://github.com/TomWhitwell/RadioMusic/issues/70
+
+> Celestial Tomes writes: "I'm having an issue with the audio quality slowly becoming distorted over time. When I turn on my system the module sounds fine. Over the course of maybe 20-30 minutes the sound quality decreases."
+
+> I also had this issue - but over a much longer timeframe - leaving the modular on overnight.
+
+> I think the problem is that there is no path to ground for the op amp input (IC4D)
+> I added a 100K resistor in parallel to C4.
+
+Based on one night's testing (!) this solved the problem completely.
