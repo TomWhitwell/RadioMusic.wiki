@@ -12,9 +12,9 @@ A very random selection of snatches of Gamelan music.
 [Instagram demo video](http://instagram.com/p/yPb-O9Dmeb/)  
 [Download .zip](https://dl.dropboxusercontent.com/u/1543473/RMGAMELAN.zip)  
 
-### Answer Phone - Tumblr (May 2015)  
+### Answer Phone - Tumblr (August 2017)  
 by Answer Phone  
 191 assorted Answering Machine recordings, cleaned up and organized from the [AnswerPhone Tumblr page] (http://answerphone.tumblr.com)  
-[Download .zip](http://answer-phone.org/radiomusic/answerphone_august_2017.zip)
+[Download .zip](http://eriktinberg.com/files/samplepacks/radiomsusic/answerphone_august_2017.zip)
 
  
