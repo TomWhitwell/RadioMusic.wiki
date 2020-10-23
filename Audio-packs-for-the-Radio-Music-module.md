@@ -10,7 +10,7 @@ Here's a selection of very poorly spliced tape loops recorded from a Nagra reel-
 by Tom Whitwell   
 A very random selection of snatches of Gamelan music.  
 [Instagram demo video](http://instagram.com/p/yPb-O9Dmeb/)  
-[Download .zip](https://dl.dropboxusercontent.com/u/1543473/RMGAMELAN.zip)  
+[Download .zip](https://www.dropbox.com/s/xc6kobcallxw3xo/RMGAMELAN.zip?dl=1)  
 
 ### Answer Phone - Tumblr (August 2017)  
 by Answer Phone  
