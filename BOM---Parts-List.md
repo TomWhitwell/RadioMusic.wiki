@@ -48,7 +48,7 @@ Mouser Project
 | 1   | 330K                 | 1/4W Resistor                              | R5                           | 660-MF1/4DCT52R3303F                            |
 | 2   | 47R                  | 1/4W Resistor                              | R1, R2                       | 660-MFS1/4DCT52R47R0                            |
 | 2   | 8.2k                 | 1/4W Resistor                              | R3, R4                       | 660-MF1/4DCT52R8201F                            |
-| 1   |                      | Teensy 3.1                                 | U1                           | pjrc.com, Cool Components or OSHPark            |
+| 1   |                      | Teensy 3.2                                 | U1                           | We recommend only buying a genuine Teensy from [Thonk](https://www.thonk.co.uk/shop/teensy-3-2/) or [PJRC](https://www.pjrc.com/store/teensy32.html) to avoid any compatibility issues |
 |     |                      | Pins or stackable long pins for Teensy     |                              |                                                 |
 | 1   |                      | 14 pin IC Socket                           |                              | 649-DILB14P-223TLF                              |
 | 1   | TL074                | TL074 Quad Op Amp                          | IC4                          | 595-TL074CN                                     |
