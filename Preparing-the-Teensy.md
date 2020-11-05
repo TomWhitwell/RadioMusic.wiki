@@ -49,3 +49,7 @@ We recommend only buying a genuine Teensy from [Thonk](https://www.thonk.co.uk/s
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/26.jpg)  
 - You can also use [stackable headers](https://www.sparkfun.com/products/10007) in these pins. This would make it possible to use the headers as an expansion port for the module, but makes the overall module a little deeper. 
 
+
+We recommend only buying a genuine Teensy from [Thonk](https://www.thonk.co.uk/shop/teensy-3-2/) or [PJRC](https://www.pjrc.com/store/teensy32.html) to avoid any compatibility issues
+
+
