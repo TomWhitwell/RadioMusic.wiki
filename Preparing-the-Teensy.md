@@ -1,5 +1,7 @@
 This guide is applicable to both RADIO MUSIC and CHORD ORGAN
 
+We recommend only buying a genuine Teensy from [Thonk](https://www.thonk.co.uk/shop/teensy-3-2/) or [PJRC](https://www.pjrc.com/store/teensy32.html) to avoid any compatibility issues
+
 ## Software 
 - It's easiest to burn the firmware before you do anything else
 - Out of the box, the Teensy can be powered over USB, but later we'll disable USB power before installing it in the module. 
