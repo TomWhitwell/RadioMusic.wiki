@@ -142,3 +142,6 @@ William's design is a "no compromise" approach worthy of audiophiles and being c
 I just got William's bare circuit board a few days ago. It's going to (hopefully) be soldered this week. I don't have any sort of definite time frame for when the Teensy Audio Library will support this new high-end hardware. But you can at least see from that thread progress is (slowly) being made.  
 When William's board becomes supported, I'll probably create code to enable that codec's noise shaped dithering for 16 bit mode as a first step. Later some limited support for 32 bit audio will be added... but using more than 16 bits will mean reworking the rest of the software using the library, so that'll be a pretty painful upgrade, software-wise. It's also pretty far off the horizon... but as you can see in that thread, it's in development and coming someday to the audio library.  
 Again, all this this is about the underlying audio library capabilities. To use any of this stuff, you'll need to modify the hardware AND fiddle with the software.
+
+## I can't find the B50k Alpha pots, can I substitute a different value?
+ - Different value pots should work just fine as long as they're both linear.
