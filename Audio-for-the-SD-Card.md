@@ -10,7 +10,7 @@ The following files take up just over 8gb on a SD Card. The mirrors are all dupl
 - [Audio Bundle, 8GB - Mirror 1 (California, HTTP, Dreamhost, .rar compressed to 4.9gb)](http://thonk.rakumin.org/)  
 - [Audio Bundle, 8GB - Mirror 2 (Switzerland, .rar compressed to 4.9gb, direct link to file)](http://infinitesimal.eu/files/16gb%20Disk.rar)
 - [Audio Bundle, 8GB - Mirror 3 (Washington DC, HTTP, 4.9gb .rar)](http://www.oomst.com/thonk/16gb%20Disk.rar)
-- [Audio Bundle, 8GB - Mirror 4 (Houston TX, HTTP, 4.9GB .RAR)] (http://www.tsyklon.com/thonk/16gb-Disk.rar)
+- [Audio Bundle, 8GB - Mirror 4 (Houston TX, HTTP, 4.9GB .RAR)](http://www.tsyklon.com/thonk/16gb-Disk.rar)
 - [Audio Bundle, 8GB - Mirror 5 (Google Docs, no Password)](https://drive.google.com/file/d/0B1xKijOXeIWqWFVYQzZpUzRZRFk/view)
 - [Audio Bundle, 8GB - Mirror 6 (Dropbox, Password required)](https://www.dropbox.com/s/y6007eluzhwd3w2/16gb%20Disk%2023-11-14.zip?dl=0)  
 
@@ -27,7 +27,7 @@ ARCHERS.RAW | Two episodes of The Archers, Radio 4, October 2014 ([Link](http://
 ARGENTIN.RAW | Cadena 3, Argentina ([Link](http://www.cadena3.com.ar/))  
 BAMOKO.RAW | Dounia 105.4 FM, Bamako, Mali     
 JAMAICA.RAW | Power 106 Kingston Jamaica   
-JAMAICA2.RAW | Jamaican roots station Springline Radio (Source: [archive.org](https://archive.org/details/Springline-jamaicaRadio)) 
+JAMAICA2.RAW | Jamaican roots station Springline Radio (Source: [archive.org](https://archive.org/details/Springline-jamaicaRadio))  
 JAPAN.RAW | Onagawa Saigai 79.3, Ishinomaki, Japan  
 HONGKONG.RAW |   
 LUANDA.RAW | Radio Ecclesia, Luanda, Angola  
