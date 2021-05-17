@@ -78,4 +78,10 @@ _s_ = scaling factor = start knob + start input
 | sub-harmonic 2 | _f_ / (_s_ ^ 2) |
 | sub-harmonic 3 | _f_ / (_s_ ^ 3) |
 | … | … |
-| sub-harmonic 7 | _f_ / (_s_ ^ 7) |
+| sub-harmonic 7 | _f_ / (_s_ ^ 7) |.  
+
+
+## Minipops
+
+Cool drum machine firmware by Johan Bergland 
+https://github.com/Trasselfrisyr/RMoxy    
