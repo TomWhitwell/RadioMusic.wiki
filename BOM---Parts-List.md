@@ -38,7 +38,7 @@ Mouser Project
 | 2   | 40 pins (cut to fit) | 36 Pin Male Header                         |                              | 649-68000-436HLF                                |
 | 2   | 36 pins (cut to fit) | 36 pin Female Header                       |                              | 517-929974-01-36-RK                             |
 | 2   | FUSE                 | 200ma PTC Poly Fuse                        | F1, F2                       | 652-MFR020-LF                                   |
-| 1   | 100k                 | 1/4W Resistor                              | R19                 | 660-MF1/4LCT52R104G                             |
+| 2   | 100k                 | 1/4W Resistor                              | R19 + spare         | 660-MF1/4LCT52R104G                             |
 | 2   | 22k                  | 1/4W Resistor                              | R9, R20             | tbc                              |
 | 1   | 10k                  | 1/4W Resistor                              | R8                           | 660-MF1/4DCT52A1002F                            |
 | 1   | 1K                   | 1/4W Resistor                              | R7                           | 660-MF1/4DCT52R1001F                            |
