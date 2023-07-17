@@ -1,6 +1,6 @@
 ## For Rev 2.1 PCB 
 
-All the parts are relatively straightforward once you have the Eurorack specific sockets and vertical pots - both available from Thonk. The [vertical SD Card Reader from Yamaichi](http://www.yamaichi.de/?id=301&L=0) is available from [Thonk](https://www.thonk.co.uk/shop/radio-music-sd-card-holder-only/). This part is available in the US from Mouser as part 945-PJS008U-3000-0. 
+All the parts are relatively straightforward once you have the Eurorack specific sockets and vertical pots - both available from Thonk. The [vertical SD Card Reader from Yamaichi](https://www.yamaichi.de/connector-solutions/card-connectors/micro-sd-card-connectors/micro-sd-card-connector-manual-type-180) is available from [Thonk](https://www.thonk.co.uk/shop/radio-music-sd-card-holder-only/). This part is available in the US from Mouser as part 945-PJS008U-3000-0. 
 
 NB: You will also need: 
 - [Micro-B USB Cable](https://www.pjrc.com/store/cable_usb_micro_b.html) - a Kindle cable works fine 
